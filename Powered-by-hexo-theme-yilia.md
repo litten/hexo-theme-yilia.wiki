@@ -8,6 +8,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## Canux blog
  - Site: http://canuxcheng.com/
- - Source code: https://github.com/crazy-canux/blog_pelican
+ - Source code: https://github.com/crazy-canux/blog_hexo
  - Features:
    - Theme: https://github.com/crazy-canux/hexo-theme-canux
