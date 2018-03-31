@@ -1,6 +1,6 @@
 Add your site to the bottom of this list, highlighting any features that may serve as examples for others.
 
-## iissnan blog
+## litten blog
  - Site: http://litten.me/
  - Source code: https://github.com/litten/litten.github.com
  - Features:
